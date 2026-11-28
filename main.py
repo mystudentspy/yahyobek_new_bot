@@ -49,3 +49,7 @@ if __name__ == "__main__":
         print("internetga yo'q")
     except TelegramUnauthorizedError:
         print("token xato!")
+
+
+
+a = 98
