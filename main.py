@@ -16,8 +16,8 @@ from handlers.users.voice import rt as voice
 from handlers.users.dice import rt as dice
 from handlers.users.contact import rt as contact
 from handlers.users.animation import rt as animation
-
-
+from handlers.users.knopka import rt as knopka
+from handlers.users.kiyimlar import rt as kiyimlar
 
 
 dp = Dispatcher()
@@ -33,6 +33,8 @@ async def main():
     dp.include_router(contact)
     dp.include_router(animation)
     dp.include_router(dice)
+    dp.include_router(knopka)
+    dp.include_router(kiyimlar)
     dp.include_router(test)
 
 
@@ -46,4 +48,4 @@ if __name__ == "__main__":
     except TelegramNetworkError:
         print("internetga yo'q")
     except TelegramUnauthorizedError:
-        print("token x ato!")
+        print("token xato!")

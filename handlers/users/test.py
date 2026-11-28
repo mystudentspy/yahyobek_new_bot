@@ -1,9 +1,11 @@
-from aiogram import Router, types,F
+from aiogram import types, filters, Router
+from keyboards.test_inline import test_inline
 rt = Router()
-@rt.message(F.photo)
-async def test(msg: types.Message):
-   await msg.answer("bu rasm")
+@rt.message(filters.Command("inline"))
+async def inline_handler(msg: types.Message):
+    await msg.answer("mana senga inline tugmalar", reply_markup=test_inline())
 
-@rt.message(F.voice)
-async def test(msg: types.Message):
-    await msg.answer("bu ovoz")
+@rt.callback_query()
+async def callback_query_handler(call: types.CallbackQuery):
+    await call.answer("yaxshi")
+    await call.answer("qales")

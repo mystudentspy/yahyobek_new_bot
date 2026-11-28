@@ -1,6 +1,6 @@
 from aiogram import Router, types, F, filters
 rt = Router()
-@rt.message()
+@rt.message(F.contact)
 async def test(msg: types.Message):
    if msg.contact:
       await msg.answer("ana endi kontakt qabul qilindi")
