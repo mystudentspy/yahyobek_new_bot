@@ -18,11 +18,14 @@ from handlers.users.contact import rt as contact
 from handlers.users.animation import rt as animation
 from handlers.users.knopka import rt as knopka
 from handlers.users.kiyimlar import rt as kiyimlar
+from handlers.tolov import rt as tolov
 
 
 dp = Dispatcher()
 async def main():
     bot = Bot(BOT_TOKEN)
+    dp.include_router(tolov)
+
     dp.include_router(start)
     dp.include_router(help)
     dp.include_router(reply)
