@@ -5,7 +5,7 @@ PRODUCTS = {
     "vip_month": {
         "title": "VIP Obuna (1 oy)",
         "description": "Yopiq kanal va qo'shimcha imkoniyatlar",
-        "price": 700_000 * 100,
+        "price": 500_000 * 100,
         "in_stock": True,
     },
     "pro_pack": {
